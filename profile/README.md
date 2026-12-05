@@ -12,5 +12,3 @@ generates their addresses and handlers from protobuf.
 ```sh
 go get braid.services/proc braid.services/actor
 ```
-
-**Pre-1.0**: nothing is tagged yet. [braid.services](https://braid.services) has the walkthrough and the roadmap.
